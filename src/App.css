@@ -1,0 +1,68 @@
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #93c5fd;
+}
+
+.contenedor {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contenedor h1 {
+  color: #172554;
+  margin-bottom: 20px;
+}
+
+.contenedor p {
+  margin: 15px;
+}
+
+.productos {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 30px;
+  width: 220px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #0002;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1e40af;
+}
